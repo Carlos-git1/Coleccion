@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="e">
 
 <head>
   <meta charset="UTF-8">
@@ -8,8 +8,11 @@
   <script src="js/galeria.js"></script>
 </head>
 
-<body>
-
+<body onload="addTabIndex()">
+  <header>
+    <h1>Galería Interactiva</h1>
+  </header>
+  <main>
   <div id="image">
     Pasa el mouse encima de una imagen y se mostrara aqui.
   </div>
@@ -31,7 +34,7 @@
 
   <img class="preview" src="https://github.com/Carlos-git1/Universidad/blob/main/images/tree_with_white_blooms.png?raw=true" alt="Cuidador" onmouseover="upDate(this)" onmouseout="unDo()" onfocus="upDate(this)" 
            onblur="unDo()">
-
+  </main>
 </body>
 
 </html>
