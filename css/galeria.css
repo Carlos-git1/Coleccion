@@ -26,13 +26,9 @@ body {
 img {
   width: 95%;
 }
-function addTabIndex() {
-  console.log("La página ha cargado: ejecutando addTabIndex() para habilitar acceso por teclado.");
-  
-  let images = document.querySelectorAll(".preview");
-  
-  for (let i = 0; i < images.length; i++) {
-    images[i].setAttribute("tabindex", "0");
-    console.log("Atributo tabindex='0' añadido a la imagen " + (i + 1));
-  }
+.preview:focus,
+.preview:hover {
+  border-color: #ffffff;
+  outline: 3px solid #000000;
+  transform: scale(1.05);
 }
